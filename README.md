@@ -17,6 +17,7 @@ Focused on building reliable embedded control firmware, real-time fieldbus commu
 | [**Do_an_1**](https://github.com/KhoaThai06/Do_an_1) | Distributed Master-Slave DC Motor Control System over CAN Bus (500 kbps) with 50 Hz PID loops, dual-mode TCP/Serial PC dashboard, and custom Altium PCB | `ESP32 FreeRTOS` · `STM32F103` · `CAN Bus` · `PID` · `C#` |
 | [**Xe_do_line**](https://github.com/KhoaThai06/Xe_do_line) | 8-channel analog line-following robot running 200 Hz 5×5 Fuzzy-PID on STM32F103 with ESP32-S3 MQTT telemetry bridge, WinForms live plots, PCB & 3D shell | `STM32F103` · `Fuzzy-PID` · `ESP32-S3` · `MQTT` · `Altium` |
 | [**robotics-engineering-roadmap**](https://github.com/KhoaThai06/robotics-engineering-roadmap) | Structured 66-lesson zero-to-hero study notes for Robotics & Industrial Robotics Engineering, standardized on `MY_LIB` + SPL V3.6.0 | `STM32F1` · `Control` · `Fieldbus` · `ROS 2` · `PLC` |
+| [**study-web**](https://github.com/KhoaThai06/study-web) | AI-assisted 1v1 learning platform (Vue 3 SPA, BYOK Gemini exam generator, KaTeX, SM-2 flashcards) with Zero-Trust Firebase RBAC | `JavaScript` · `Vue 3` · `Firebase` · `RBAC` |
 
 ### Contact
 - Email: `khoathai153@gmail.com`
